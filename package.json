@@ -1,0 +1,54 @@
+{
+  "name": "meeting-mind-ai",
+  "description": "AI-powered meeting summarizer that transforms transcripts into actionable summaries",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "keywords": [
+    "ai",
+    "meeting",
+    "summarizer",
+    "react",
+    "vite",
+    "tailwindcss",
+    "transcript",
+    "artificial-intelligence"
+  ],
+  "author": "Meeting Mind Team",
+  "license": "MIT",
+  "homepage": "http://meeting-mind.readymindit.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/N00BSC00B/MeetingMind-AI.git"
+  },
+  "bugs": {
+    "url": "https://github.com/N00BSC00B/MeetingMind-AI/issues"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "preview": "vite preview",
+    "clean": "rm -rf dist node_modules/.vite",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.12",
+    "axios": "^1.11.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "tailwindcss": "^4.1.12"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.33.0",
+    "@types/react": "^19.1.10",
+    "@types/react-dom": "^19.1.7",
+    "@vitejs/plugin-react": "^5.0.0",
+    "eslint": "^9.33.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.20",
+    "globals": "^16.3.0",
+    "vite": "^7.1.2"
+  }
+}
